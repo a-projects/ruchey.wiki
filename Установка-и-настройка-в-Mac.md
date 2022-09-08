@@ -4,12 +4,12 @@
 <pre>sudo cp -rf mac-ruchey.bundle /Library/Keyboard\ Layouts/</pre>
 
 Установка сборки (bundle) раскладки как пользовательской:
-<pre>sudo cp -rf mac-ruchey.bundle ~/library/Keyboard\ Layouts/</pre>
+<pre>cp -rf mac-ruchey.bundle ~/Library/Keyboard\ Layouts/</pre>
 
 Удаление раскладки системной:
 <pre>sudo rm -rf /Library/Keyboard\ Layouts/mac-ruchey.bundle</pre>
 
 Удаление раскладки пользовательской:
-<pre>sudo rm -rf ~/library/Keyboard\ Layouts/mac-ruchey.bundle</pre>
+<pre>rm -rf ~/Library/Keyboard\ Layouts/mac-ruchey.bundle</pre>
 
 К сожалению другого способа удаления не предусмотрено.
