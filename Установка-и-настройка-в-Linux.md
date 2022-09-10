@@ -6,11 +6,11 @@
 
 **Gnome:**
 
-![Screenshot_15](https://user-images.githubusercontent.com/38563625/189498138-2942e6ea-37b6-4808-b073-d646cd750ec8.png)
+> ![изображение](https://user-images.githubusercontent.com/38563625/189498138-2942e6ea-37b6-4808-b073-d646cd750ec8.png)
 
 **KDE**
 
-![Screenshot_8](https://user-images.githubusercontent.com/38563625/189497893-b681a842-e985-4873-8b7d-2488ae9e3ea3.png)
+> ![изображение](https://user-images.githubusercontent.com/38563625/189497893-b681a842-e985-4873-8b7d-2488ae9e3ea3.png)
 
 
 #### Для применения раскладок в консоли 
