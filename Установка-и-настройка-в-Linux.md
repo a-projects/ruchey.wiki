@@ -1,16 +1,23 @@
 В Linux раскладки будут доступны из коробки, начиная с пакета **xkeyboard-config-2.37** (Версия 1.4 с пакета **xkeyboard-config-2.36**). Для установки в Debian 12, Ubuntu 21.10 и ниже достаточно установить пакет **xkb-ruchey_\<version\>_all.deb**. В пакете используется автоматический патчер, который добавляет раскладку даже после обновления пакета XKB.
 
-#### Для применения раскладок в KDE
+#### Для применения раскладок в UI
 Необходимо добавить сами раскладки. И указать использование клавиши AltGr (правый Alt) для **третьего уровня**. 
 
-> ![изображение](https://user-images.githubusercontent.com/38563625/154351878-243e5ed8-cc5c-4a70-8f62-9a9b0083fdea.png)
+**Gnome:**
+
+![Screenshot_15](https://user-images.githubusercontent.com/38563625/189498138-2942e6ea-37b6-4808-b073-d646cd750ec8.png)
+
+**KDE**
+
+![Screenshot_8](https://user-images.githubusercontent.com/38563625/189497893-b681a842-e985-4873-8b7d-2488ae9e3ea3.png)
+
 
 #### Для применения раскладок в консоли 
 Необходимо изменить файл "_/etc/default/keyboard_":
 <pre>
 XKBMODEL="pc104"
 XKBLAYOUT="ru,ru"
-XKBVARIANT="ruchey_latin,ruchey_cyrillic"
+XKBVARIANT="ruchey_en,ruchey_ru"
 XKBOPTIONS="grp:caps_toggle,lv3:ralt_switch,grp_led:scroll"
 BACKSPACE="guess"
 </pre>
